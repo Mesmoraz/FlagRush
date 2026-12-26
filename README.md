@@ -1,12 +1,13 @@
 # FlagRush
 
-**▶ Play the prototype: https://mesmoraz.github.io/FlagRush/** (Chrome/Edge/Firefox; ~13 MB; WebGL2 — see the WebGPU note in [docs/m1-web-spike.md](docs/m1-web-spike.md))
+**▶ Try it in your browser: https://mesmoraz.github.io/FlagRush/** (Chrome/Edge/Firefox; ~13 MB; WebGL2 — see the WebGPU note in [docs/m1-web-spike.md](docs/m1-web-spike.md))
 
-A capture-the-flag **networking simulator** built to demonstrate 100–150 player, server-authoritative
-multiplayer in Unity 6.6 with DOTS (Entities + Netcode for Entities), playable in the browser.
+A **netcode debugging tool** that runs in a browser tab. Change latency, jitter, packet loss or tick rate
+and see what it does to a live, server-authoritative session with up to 150 players (149 of them bots).
+Built in Unity 6.6 with DOTS (Entities + Netcode for Entities).
 
-Portfolio game #1. Target skills: modern netcode at scale, state that survives disconnects, physical
-inventory, crafting/production loops, vehicles — all built as *simple* systems.
+The capture-the-flag match is there to give the netcode something real to carry: movement, shooting,
+health and flags that change hands.
 
 ## What you're looking at
 
@@ -20,7 +21,7 @@ Open the **Sandbox** tab (`?level=2`) for live controls: latency/jitter/loss, ti
 
 Open the **Player** tab (`?level=3`) to drive a green cube with WASD or a gamepad (click the game first), with bots on the same input path, a prediction on/off toggle and live prediction readouts.
 
-Open the **Match** tab (`?level=4`) to play capture the flag against 31 bots by default (add `&bots=149` for the 150-player load test): WASD to move, hold the mouse (or right trigger) to shoot, take the enemy flag home. Hits are decided by the server, with no lag compensation yet.
+Open the **Match** tab (`?level=4`) to test it under a full capture-the-flag match, with 31 bots by default (add `&bots=149` for the 150-player load test): WASD to move, hold the mouse (or right trigger) to shoot, take the enemy flag home. Hits are decided by the server, with no lag compensation yet.
 
 ## What the numbers mean
 
